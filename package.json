@@ -1,0 +1,25 @@
+{
+  "name": "spark-plugs",
+  "version": "0.2.0",
+  "description": "A tiny reactive store with React hooks, time travel via a flux capacitor, and a shallow-compare selector engine.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.6.0"
+  }
+}
